@@ -9,7 +9,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="assets/css/style.css?v=7">
+  <link rel="stylesheet" href="assets/css/style.css?v=9">
 </head>
 <body>
 
@@ -45,6 +45,25 @@
   <main>
     <!-- HERO -->
     <section class="hero">
+      <svg class="hero__art" viewBox="0 0 400 400" aria-hidden="true">
+        <g fill="none" stroke="currentColor" stroke-width="5" stroke-linecap="round" stroke-linejoin="round">
+          <circle cx="200" cy="58" r="10"/>
+          <path d="M200 70 V338"/>
+          <path d="M150 338 H250 M128 354 H272"/>
+          <g class="hero__beam">
+            <path d="M70 92 H330"/>
+            <circle cx="200" cy="92" r="7"/>
+            <g class="hero__pan hero__pan--l">
+              <path d="M70 92 L38 196 M70 92 L102 196"/>
+              <path d="M30 196 H110 Q70 240 30 196 Z"/>
+            </g>
+            <g class="hero__pan hero__pan--r">
+              <path d="M330 92 L298 196 M330 92 L362 196"/>
+              <path d="M290 196 H370 Q330 240 290 196 Z"/>
+            </g>
+          </g>
+        </g>
+      </svg>
       <div class="container hero__inner">
         <div class="hero__text reveal">
           <p class="eyebrow">Advocates · Chengalpattu</p>
@@ -69,7 +88,18 @@
       <div class="container about">
         <div class="about__media reveal">
           <div class="about__card">
-            <img src="assets/images/logo.jpg" alt="Golden Creep Law Associates logo" width="160" height="160">
+            <svg class="court" viewBox="0 0 240 180" role="img" aria-label="Illustration of a courthouse">
+              <path class="court__roof" d="M14 62 L120 14 L226 62 Z"/>
+              <circle class="court__seal" cx="120" cy="44" r="9"/>
+              <rect class="court__beam" x="18" y="62" width="204" height="12" rx="2"/>
+              <rect class="court__col" x="34" y="80" width="14" height="70" rx="2"/>
+              <rect class="court__col" x="74" y="80" width="14" height="70" rx="2"/>
+              <rect class="court__col" x="113" y="80" width="14" height="70" rx="2"/>
+              <rect class="court__col" x="152" y="80" width="14" height="70" rx="2"/>
+              <rect class="court__col" x="192" y="80" width="14" height="70" rx="2"/>
+              <rect class="court__step" x="10" y="150" width="220" height="10" rx="2"/>
+              <rect class="court__step" x="0" y="162" width="240" height="10" rx="2"/>
+            </svg>
             <p>“Clear advice. Committed representation.”</p>
           </div>
         </div>
@@ -273,6 +303,27 @@
           <li class="reveal"><h3>Advice &amp; Plan</h3><p>We explain your options and the recommended way forward.</p></li>
           <li class="reveal"><h3>Action</h3><p>Drafting, filing, representation or registration — with regular updates.</p></li>
         </ol>
+      </div>
+    </section>
+
+    <!-- QUOTE BAND -->
+    <section class="quote-band" aria-label="Our motto">
+      <div class="container quote-band__inner reveal">
+        <svg class="gavel" viewBox="0 0 200 160" aria-hidden="true">
+          <rect class="gavel__block" x="100" y="124" width="92" height="18" rx="4"/>
+          <rect class="gavel__base" x="112" y="142" width="68" height="8" rx="3"/>
+          <g class="gavel__spark">
+            <path d="M104 112 L94 102 M146 106 V92 M188 112 L198 102"/>
+          </g>
+          <g class="gavel__arm">
+            <path class="gavel__handle" d="M24 146 L112 82"/>
+            <rect class="gavel__head" x="92" y="52" width="62" height="30" rx="6" transform="rotate(-36 123 67)"/>
+          </g>
+        </svg>
+        <blockquote>
+          <p>“Satyameva Jayate”</p>
+          <cite>Truth alone triumphs</cite>
+        </blockquote>
       </div>
     </section>
 
