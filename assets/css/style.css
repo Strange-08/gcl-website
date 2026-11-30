@@ -178,6 +178,24 @@ p { margin: 0 0 1em; }
 .form input, .form select, .form textarea { font: inherit; font-size: 16px; width: 100%; min-height: 46px; padding: .75rem .9rem; border: 1px solid var(--line); border-radius: 8px; background: var(--cream); }
 .form input:focus, .form select:focus, .form textarea:focus { outline: 2px solid var(--gold); border-color: transparent; }
 .form__note { font-size: .8rem; color: var(--muted); margin: 0; }
+/* Bank auction card spans the full row; its list in two columns */
+.service--wide { grid-column: 1 / -1; }
+.service--wide ul { grid-template-columns: 1fr 1fr; column-gap: 2rem; }
+@media (max-width: 640px) { .service--wide ul { grid-template-columns: 1fr; } }
+
+/* Our offices */
+.offices { margin-top: 3.5rem; }
+.offices__title { font-size: 1.8rem; margin-bottom: 1.25rem; }
+.offices__grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1.25rem; }
+.office { background: var(--green-800); border: 1px solid rgba(201,162,74,.25); border-radius: var(--radius); padding: 1.6rem; display: flex; flex-direction: column; transition: border-color .3s, transform .3s; }
+.office:hover { border-color: var(--gold); transform: translateY(-4px); }
+.office__tag { align-self: flex-start; font-size: .7rem; font-weight: 700; text-transform: uppercase; letter-spacing: .14em; color: var(--green-900); background: var(--gold); border-radius: 999px; padding: .3em .8em; margin-bottom: .9rem; }
+.office h4 { font-family: var(--serif); font-size: 1.6rem; color: #fff; margin: 0 0 .5rem; }
+.office p { color: rgba(255,255,255,.75); font-size: .93rem; margin: 0 0 .6rem; }
+.office__meta { color: var(--gold-light) !important; font-weight: 600; }
+.office__actions { display: flex; flex-wrap: wrap; gap: .6rem; margin-top: auto; padding-top: .6rem; }
+@media (max-width: 960px) { .offices__grid { grid-template-columns: 1fr; } }
+
 .map { margin-top: 3rem; }
 .map iframe { width: 100%; height: 320px; border: 0; border-radius: var(--radius); display: block; }
 
