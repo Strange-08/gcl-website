@@ -1,13 +1,14 @@
 :root {
-  --green-900: #12553d;
-  --green-800: #19664a;
-  --green-700: #23804f;
+  /* Royal theme: chocolate brown + ivory + gold (variable names kept for compatibility) */
+  --green-900: #3a2216;
+  --green-800: #4a2d1e;
+  --green-700: #6a412c;
   --gold: #c9a24a;
   --gold-light: #e6c97a;
-  --cream: #eef7f1;
-  --ink: #15261e;
-  --muted: #52665b;
-  --line: #d3e7da;
+  --cream: #f8f1e1;
+  --ink: #2b1c13;
+  --muted: #6b5a4e;
+  --line: #e8dbc0;
   --radius: 14px;
   --header-h: 76px;
   --serif: "Cormorant Garamond", Georgia, serif;
@@ -16,7 +17,7 @@
 
 *, *::before, *::after { box-sizing: border-box; }
 html { scroll-behavior: smooth; scroll-padding-top: calc(var(--header-h) + 4px); -webkit-text-size-adjust: 100%; }
-body { margin: 0; font-family: var(--sans); color: var(--ink); background: #fff; line-height: 1.65; font-size: 16px; overflow-x: hidden; }
+body { margin: 0; font-family: var(--sans); color: var(--ink); background: #fffcf4; line-height: 1.65; font-size: 16px; overflow-x: hidden; }
 body.locked { overflow: hidden; }
 img { max-width: 100%; height: auto; display: block; }
 a { color: inherit; }
@@ -40,7 +41,7 @@ p { margin: 0 0 1em; }
 .btn--sm { padding: .55em 1.2em; }
 
 /* Disclaimer */
-.disclaimer { position: fixed; inset: 0; background: rgba(10,52,37,.85); backdrop-filter: blur(4px); z-index: 100; display: none; place-items: center; padding: 16px; }
+.disclaimer { position: fixed; inset: 0; background: rgba(40,23,14,.86); backdrop-filter: blur(4px); z-index: 100; display: none; place-items: center; padding: 16px; }
 .disclaimer.show { display: grid; }
 .disclaimer__box { background: #fff; width: 100%; max-width: 560px; border-radius: var(--radius); padding: 2rem; text-align: center; border-top: 4px solid var(--gold); max-height: calc(100vh - 32px); overflow: auto; }
 .disclaimer__box img { margin: 0 auto 1rem; }
@@ -200,7 +201,7 @@ p { margin: 0 0 1em; }
 .map iframe { width: 100%; height: 320px; border: 0; border-radius: var(--radius); display: block; }
 
 /* Footer */
-.footer { background: #0c3d2b; color: rgba(255,255,255,.6); padding: 2.5rem 0; text-align: center; font-size: .9rem; }
+.footer { background: #26160d; color: rgba(255,255,255,.6); padding: 2.5rem 0; text-align: center; font-size: .9rem; }
 .footer__inner { display: grid; justify-items: center; gap: .5rem; }
 .footer__inner p { margin: 0; }
 .brand--footer span { color: #fff; }
