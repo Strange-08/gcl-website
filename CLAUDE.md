@@ -13,6 +13,8 @@ Client website for an advocate's office in Chengalpattu. Plain static site: no b
 - Live URL: https://strange-08.github.io/gcl-website/
 - Any push to `main` goes live in 1–2 minutes. No domain yet; a custom domain can be added later under Settings → Pages.
 
+- Main hosting (from Dec 2026): GoDaddy cPanel, files in `public_html`. Uploaded by the user via VS Code SFTP extension (`.vscode/sftp.json`, uploadOnSave; not in git). GitHub stays the backup/history; don't FTP-push from scripts.
+
 ## Rules for changes
 - Keep it static (HTML/CSS/JS only) — GitHub Pages cannot run PHP or a backend.
 - Keep the Bar Council of India disclaimer popup; legally required for an advocate's site. No "best lawyer"-style claims, no client testimonials, no solicitation language.
